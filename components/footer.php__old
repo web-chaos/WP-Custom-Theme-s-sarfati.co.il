@@ -1,0 +1,127 @@
+<footer class="footer">
+
+	<div class="footer__container">
+
+		<div class="footer__inner">
+
+			<div class="footer__column">
+
+				<div class="footer__preamble">
+
+					<p><?php if( get_theme_mod( 'sarfati_contact_preamble' ) ) echo esc_html( get_theme_mod( 'sarfati_contact_preamble' ) ); ?></p>
+
+					<a href="<?php echo home_url('/'); ?>"><img src="<?php echo get_template_directory_uri(); ?>/img/footer-logo.svg" alt="Sarfati" loading="lazy"></a>
+
+				</div>
+
+			</div>
+
+			<div class="footer__column">
+
+				<div class="footer__contact" style="background-image: url( <?php echo get_template_directory_uri(); ?>/img/footer-logo.svg );">
+
+					<?php if( get_theme_mod( 'sarfati_contact_address' ) ) { ?>
+
+						<div><?php echo esc_html( get_theme_mod( 'sarfati_contact_address' ) ); ?></div>
+
+					<?php } ?>
+
+					<?php if( get_theme_mod( 'sarfati_contact_zipcode' ) ) { ?>
+
+						<div><?php echo esc_html( get_theme_mod( 'sarfati_contact_zipcode' ) ); ?></div>
+
+					<?php } ?>
+
+					<?php if( get_theme_mod( 'sarfati_contact_phone' ) ) { ?>
+
+						<div><a href="tel:<?php echo esc_html( get_theme_mod( 'sarfati_contact_phone' ) ); ?>"><?php echo esc_html( get_theme_mod( 'sarfati_contact_phone' ) ); ?></a></div>
+
+					<?php } ?>
+
+					<?php if( get_theme_mod( 'sarfati_contact_email' ) ) { ?>
+
+						<div><a href="mailto:<?php echo esc_html( get_theme_mod( 'sarfati_contact_email' ) ); ?>"><?php echo esc_html( get_theme_mod( 'sarfati_contact_email' ) ); ?></a></div>
+
+					<?php } ?>
+
+				</div>
+
+			</div>
+
+			<div class="footer__column">
+
+				<div class="footer__menu">
+
+					<?php
+
+						wp_nav_menu(
+
+							array(
+
+								'theme_location' => 'menu-footer-1',
+
+								'menu_id'        => 'menu-footer-1',
+
+								'container'      => false,
+
+							)
+
+						);
+
+						wp_nav_menu(
+
+							array(
+
+								'theme_location' => 'menu-footer-2',
+
+								'menu_id'        => 'menu-footer-2',
+
+								'container'      => false,
+
+							)
+
+						);
+
+					?>
+
+				</div>
+
+			</div>
+
+			<div class="footer__column">
+
+				<div class="footer__link">
+
+					<?php if( get_theme_mod( 'sarfati_contact_facebook' ) ) { ?>
+
+						<div><a href="<?php echo esc_html( get_theme_mod( 'sarfati_contact_facebook' ) ); ?>" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" width="19.414" height="16.828" viewBox="0 0 19.414 16.828"><g id="Сгруппировать_168" data-name="Сгруппировать 168" transform="translate(18.414 1.414) rotate(90)"><path id="Линия_2" data-name="Линия 2" d="M1,17H-1V-1H1Z" transform="translate(7)" fill="#fff"/><path id="Линия_12" data-name="Линия 12" d="M0,8.414-1.414,7,7-1.414,8.414,0Z" transform="translate(7 10)" fill="#fff"/><path id="Линия_13" data-name="Линия 13" d="M7,8.414-1.414,0,0-1.414,8.414,7Z" transform="translate(0 10)" fill="#fff"/></g></svg><?php echo esc_html__( 'פייסבוק', 'sarfati' ); ?></a></div>
+
+					<?php } ?>
+
+					<?php if( get_theme_mod( 'sarfati_contact_in' ) ) { ?>
+
+						<div><a href="<?php echo esc_html( get_theme_mod( 'sarfati_contact_in' ) ); ?>" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" width="19.414" height="16.828" viewBox="0 0 19.414 16.828"><g id="Сгруппировать_168" data-name="Сгруппировать 168" transform="translate(18.414 1.414) rotate(90)"><path id="Линия_2" data-name="Линия 2" d="M1,17H-1V-1H1Z" transform="translate(7)" fill="#fff"/><path id="Линия_12" data-name="Линия 12" d="M0,8.414-1.414,7,7-1.414,8.414,0Z" transform="translate(7 10)" fill="#fff"/><path id="Линия_13" data-name="Линия 13" d="M7,8.414-1.414,0,0-1.414,8.414,7Z" transform="translate(0 10)" fill="#fff"/></g></svg><?php echo esc_html__( 'לינקדאין', 'sarfati' ); ?></a></div>
+
+					<?php } ?>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="footer__copyright">
+
+			<div><img src="<?php echo get_template_directory_uri(); ?>/img/namelessspace-logo.svg" alt="Sarfati" loading="lazy"></div>
+
+			<p><?php echo date( 'Y' ); ?> <?php if( get_theme_mod( 'sarfati_contact_copyright' ) ) echo esc_html( get_theme_mod( 'sarfati_contact_copyright' ) ); ?></p>
+
+		</div>
+
+	</div>
+
+</footer>
+
+
+
+<div class="scroll-up"><svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60"><g><g><g><path fill="#000" d="M0 30C0 13.431 13.431 0 30 0c16.569 0 30 13.431 30 30 0 16.569-13.431 30-30 30C13.431 60 0 46.569 0 30z"/></g><g><g><path fill="none" stroke="#fff" stroke-linecap="square" stroke-miterlimit="20" stroke-width="2" d="M30 42.084V18.75"/></g><g><path fill="none" stroke="#fff" stroke-linecap="square" stroke-miterlimit="20" stroke-width="2" d="M40 27.917l-10-10"/></g><g><path fill="none" stroke="#fff" stroke-linecap="square" stroke-miterlimit="20" stroke-width="2" d="M20 27.917l10-10"/></g></g></g></g></svg></div>
